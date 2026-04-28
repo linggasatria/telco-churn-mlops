@@ -60,7 +60,7 @@ CODE/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/telco_churn_prediction.git
+git clone https://github.com/linggasatria/telco-churn-mlops.git
 cd telco_churn_prediction
 ```
 
